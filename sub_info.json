@@ -1,12 +1,12 @@
 {
-  "updated_at_utc": "2026-12-06T12:55:36.222570+00:00",
-  "total_us_configs": 1368,
-  "total_raw_fetched": 4425,
+  "updated_at_utc": "2026-12-06T21:38:19.086732+00:00",
+  "total_us_configs": 1370,
+  "total_raw_fetched": 4462,
   "protocol_breakdown": {
     "vless": 0,
-    "vmess": 251,
-    "trojan": 112,
-    "ss": 1005,
+    "vmess": 267,
+    "trojan": 105,
+    "ss": 998,
     "other": 0
   },
   "format": "v2rayNG / Clash / Sing-box compatible Base64"
