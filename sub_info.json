@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-25T05:08:55.498085+00:00",
-  "total_us_configs": 1386,
-  "total_raw_fetched": 4682,
+  "updated_at_utc": "2026-12-25T13:10:33.351923+00:00",
+  "total_us_configs": 1389,
+  "total_raw_fetched": 4690,
   "protocol_breakdown": {
     "vless": 0,
-    "vmess": 252,
-    "trojan": 105,
+    "vmess": 253,
+    "trojan": 107,
     "ss": 1029,
     "other": 0
   },
